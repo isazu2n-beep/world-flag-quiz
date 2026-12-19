@@ -1,3 +1,25 @@
+.next-button {
+  display: block;
+  margin: 24px auto;
+  min-width: 200px;
+  height: 48px;
+  background-color: #38bdf8;
+  color: white;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.quiz-page {
+  position: relative;
+  min-height: 100vh;
+}
+
+.quiz-content {
+  position: relative;
+  z-index: 1;
+}
+
 .counter {
   font-size: 16px;
   padding: 5px 10px;
@@ -167,7 +189,7 @@
 
   &::before,
   &::after {
-    content: '';
+    content: "";
     position: absolute;
     top: -4.5px;
     border: 5px solid transparent;

@@ -1,3 +1,6 @@
+import { Button } from "@yamada-ui/react";
+import "./Result.css";
+
 function Result(props) {
   return (
     <div>
@@ -7,7 +10,9 @@ function Result(props) {
         {props.total}問中 {props.score}問正解！
       </p>
 
-      <button onClick={props.onRestart}>もう一度遊ぶ</button>
+      <Button className="restart-button" onClick={props.onRestart}>
+        もう一度遊ぶ
+      </Button>
     </div>
   );
 }

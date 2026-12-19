@@ -1,0 +1,11 @@
+.restart-button {
+  display: block;
+  margin: 32px auto;
+  min-width: 240px;
+  height: 56px;
+  background-color: #38bdf8;
+  color: white;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: bold;
+}

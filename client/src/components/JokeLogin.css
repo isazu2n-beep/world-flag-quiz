@@ -1,0 +1,42 @@
+.joke-login {
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 32px;
+  text-align: center;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 32px;
+  text-align: left;
+}
+
+.login-form input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.joke-title-button {
+  border: none;
+  background: transparent;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  padding: 0;
+}
+
+.joke-title-button:focus-visible {
+  outline: 2px solid #38bdf8;
+  outline-offset: 4px;
+}
+
+.joke-message {
+  margin-top: 24px;
+  color: red;
+  font-size: 16px;
+  font-weight: bold;
+}

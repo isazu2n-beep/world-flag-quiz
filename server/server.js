@@ -1,10 +1,12 @@
 const express = require("express");
 const knex = require("knex");
 const config = require("./knexfile");
+const serverless = require("serverless-http");
 
 const app = express();
-const PORT = 3000;
-const db = knex(config.development);
+const PORT = process.env.PORT || 3000;
+const enviroment = process.env.NODE_ENV || "development";
+const db = knex(config[enviroment]);
 
 //動作確認用
 app.get("/", (req, res) => {
@@ -72,6 +74,10 @@ app.get("/api/questions", async (req, res) => {
   }
 });
 
-app.listen(PORT, () => {
-  console.log(`Server running on http://localhost:${PORT}`);
-});
+if (require.main === module) {
+  app.listen(PORT, () => {
+    console.log(`Server running on http://localhost:${PORT}`);
+  });
+}
+
+module.exports.handler = serverless(app);
